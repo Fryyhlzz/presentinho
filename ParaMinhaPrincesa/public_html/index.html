@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>♡ meu cantinho para você ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Comic+Neue:wght@300;700&family=Press+Start+2P&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body{
+  background: repeating-linear-gradient(45deg,#ffd6e8,#ffd6e8 20px,#fff0f7 20px,#fff0f7 40px);
+  font-family:'Comic Neue', cursive;
+  color:#5a2a3a;
+  margin:0;
+}
+
+header{
+  text-align:center;
+  padding:40px;
+  background:linear-gradient(#fff0f7,#ffd6e8);
+  border-bottom:5px dotted #ff9acb;
+}
+
+header h1{
+  font-family:'Pacifico', cursive;
+  font-size:64px;
+  color:#ff5fa2;
+  text-shadow:2px 2px white,0 0 10px #fff;
+}
+
+.marquee{
+  font-family:'Press Start 2P';
+  font-size:12px;
+  color:#ff3f9f;
+}
+
+.container{
+  display:flex;
+  padding:30px;
+}
+
+/* 🌸 SIDEBAR ESTILIZADA */
+.sidebar{
+  width:30%;
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:18px;
+  align-content:start;
+}
+
+.sidebar img{
+  width:100%;
+  max-width:160px;
+  justify-self:center;
+  border:6px solid #fff;
+  border-radius:12px;
+  box-shadow:0 0 15px #ff9acb;
+  position:relative;
+}
+
+/* imagem grande do topo */
+.sidebar img.solo{
+  grid-column:1 / -1;
+  max-width:220px;
+}
+
+/* flutuação */
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-6px);}
+  100%{transform:translateY(0);}
+}
+    
+/* ✨ glitter */
+.sidebar img::after{
+  content:"✧ ✦ ✨";
+  position:absolute;
+  top:-12px;
+  right:-10px;
+  font-size:14px;
+  animation:sparkle 1.4s infinite alternate;
+  pointer-events:none;
+}
+
+@keyframes sparkle{
+  from{opacity:0.4; transform:scale(1);}
+  to{opacity:1; transform:scale(1.3);}
+}
+
+/* 🎀 kaomoji */
+.sidebar img::before{
+  content:"(｡˃ ᵕ ˂ )⸝♡";
+  position:absolute;
+  bottom:-18px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:12px;
+  color:#ff5fa2;
+}
+
+.content{
+  width:70%;
+  padding:20px;
+}
+
+button{
+  display:block;
+  width:100%;
+  margin:15px 0;
+  padding:15px;
+  font-family:'Dancing Script', cursive;
+  font-size:26px;
+  background:linear-gradient(#ffe6f2,#ffb6d9);
+  border:4px dashed #ff5fa2;
+  color:#5a2a3a;
+  cursor:pointer;
+}
+
+.popup{
+  display:none;
+  background:#fff0f7;
+  border:6px double #ff9acb;
+  padding:25px;
+  margin-top:20px;
+  animation:fade 0.6s;
+}
+
+.popup h2{
+  font-family:'Pacifico';
+  color:#ff5fa2;
+}
+
+.popup p{
+  font-size:18px;
+  line-height:1.8;
+}
+
+@keyframes fade{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+  background:#ffd6e8;
+}
+</style>
+
+<script>
+function toggle(id){
+  const el = document.getElementById(id);
+  el.style.display = el.style.display === 'block' ? 'none' : 'block';
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<h1>♡ feliz natal ♡</h1>
+<div class="marquee">
+<marquee behavior="alternate">★ ✿ ♡ feito com todo meu coração só para você ♡ ✿ ★</marquee>
+</div>
+</header>
+
+<div class="container">
+
+<div class="sidebar">
+  <img src="imagens/img5.jpeg" class="solo">
+  <img src="imagens/img4.jpeg">
+  <img src="imagens/img3.jpeg">
+  <img src="imagens/img1.jpeg"> 𓆩💙𓆪 𝓣𝓮 𝓪𝓶𝓸 𝓶𝓪𝓲𝓼 𝓺𝓾𝓮 𝓽𝓾𝓭𝓸 𓆩💙𓆪
+( >///< )♡
+(｡♥‿♥｡)
+꒰ ✧ ꒱ te amooo te amooo te amooo ꒰ ✧ ꒱
+ meu coração faz doki doki toda vez que penso em você 
+(づ｡◕‿‿◕｡)づ 💙💙💙
+𝒕𝒆 𝒂𝒎𝒐 𝒄𝒐𝒎 𝒕𝒐𝒅𝒂 𝒂 𝒂𝒍𝒎𝒂 𝒆 𝒄𝒐𝒎 𝒕𝒐𝒅𝒐 𝒐 𝒄𝒂𝒓𝒊𝒏𝒉𝒐 𝒅𝒐 𝒎𝒖𝒏𝒅𝒐 💙✨
+(っ˘з(˘⌣˘ ) ♡ 
+</div>
+
+<div class="content">
+
+<button onclick="toggle('p1')">𐔌՞꜆.  ̫.꜀՞𐦯 poesias que escrevi pensando em você ⊱ ۫ ✧</button>
+<div class="popup" id="p1">
+<h2>♡ poesias ♡</h2>
+<p>
+     ✦ ✦ 𝓟𝓞𝓔𝓢𝓘𝓐 𝟏 ✦ ✦
+<p>
+ "VOCÊ VIROU MEU LUGAR NO MUNDO"
+</p>
+Antes de você, eu achava que casa era endereço.
+Quatro paredes, um teto, um lugar pra voltar.
+Mas você chegou e mudou a definição de tudo.
+<p>
+Casa agora é pensar em você quando o dia pesa.
+É sentir o peito desacelerar só de ler seu nome.
+É perceber que, mesmo no meio do caos,
+há um ponto fixo onde tudo em mim descansa, você.
+    <p>
+Te amar não foi barulhento.
+Foi silencioso, profundo,
+como quem finalmente senta depois de andar a vida inteira.
+E agora, mesmo quando estou longe,
+é em você que eu moro.
+        <p>
+               ✦ ✦ 𝓟𝓞𝓔𝓢𝓘𝓐 𝟐 ✦ ✦
+            <p>
+            "SUA BELEZA NÃO PEDE PERMISSÃO"
+            <p>
+                Sua beleza não pede licença para existir.
+Ela simplesmente acontece.
+                <p>
+                    Ela mora no jeito que você sente,
+no cuidado que você tem com o mundo,
+na forma como seu coração é maior
+do que qualquer medo.
+                    <p>
+                        Você é linda quando ri,
+quando fica séria,
+quando está distraída,
+quando não está tentando ser nada além de você.
+
+                        <p>
+                            E o mais perigoso da sua beleza
+é que ela não chama atenção,
+ela prende.
+E eu fiquei.
+<p>
+     ✦ ✦ 𝓟𝓞𝓔𝓢𝓘𝓐 𝟑 ✦ ✦
+    <p>
+    "ERA VOCÊ O TEMPO TODO"
+    <p>
+        Hoje eu entendo tudo o que veio antes de você.
+Cada espera,
+cada decepção,
+cada caminho errado.
+        <p>
+            Nada foi em vão.
+Tudo estava me levando até você.
+            <p>
+                Como se a vida tivesse me preparado
+pra reconhecer seu coração
+quando ele aparecesse.
+                <p>
+                    E apareceu.
+No momento certo,
+do jeito certo,
+do jeito que meu coração soube
+antes mesmo de eu entender.
+                    <p>
+                        Era você.
+Sempre foi.
+                     <p>
+                           ✦ ✦ 𝓟𝓞𝓔𝓢𝓘𝓐 𝟒 ✦ ✦
+                          <p>
+                              "QUANDO SINTO SUA FALTA"
+                               <p>
+                                   
+Sentir sua falta não é só querer sua presença.
+É querer dividir o silêncio,
+o riso,
+o nada.
+
+                                    <p>
+                                                  É perceber você nos detalhes do dia,
+nas músicas,
+nas memórias,
+nos pensamentos aleatórios.                             
+                                         <p>
+                                             Você mora em mim de um jeito silencioso,
+mas constante.
+E quando a saudade aperta,
+eu lembro:
+amar você vale qualquer distância.
+                                              <p>
+                                                   ✦ ✦ 𝓟𝓞𝓔𝓢𝓘𝓐 𝟓 ✦ ✦
+                                                   <p>
+                                                       "EU ESCOLHO VOCÊ"
+                                                        <p>
+                                                            Amar você não é impulso,
+é decisão.
+Tomada todos os dias,
+com o coração aberto.
+                                                             <p>
+                                                                 Eu te escolho quando é fácil,
+mas também quando é difícil.
+Te escolho na calma,
+no caos,
+no silêncio.
+                                                                  <p>
+                                                                      Não prometo perfeição,
+prometo verdade.
+E se amar é escolher alguém pra caminhar junto,
+então saiba:
+eu escolho você.
+Sempre.
+                                                                    
+</div>
+
+<button onclick="toggle('p2')">₍ᐢ. .ᐢ₎ quando nos conhecemos ｡𖦹°‧</button>
+<div class="popup" id="p2">
+<h2>☆ o começo ☆</h2>
+<p>
+Sabe amor, eu nunca imaginei nem por um segundo que tudo fosse acontecer do jeito que aconteceu, quando mandei aquela primeira mensagem não existia nenhum plano secreto do meu coração, nenhuma intenção escondida de me apaixonar perdidamente por você, era simples, era leve, era só a vontade de criar uma amizade, de conhecer alguém novo, de trocar palavras sem compromisso, e eu consegui isso. Consegui uma amizade linda sem perceber que aos poucos, ela estava se transformando em algo muito maior.
+<p>
+No começo a gente conversava, só isso, mensagens indo e vindo, risadas soltas, assuntos aleatórios que se estendiam mais do que era esperado, e então sem que nenhum de nós percebesse, começamos a fazer parte da rotina um do outro, você virou aquele “bom dia” que eu esperava, aquela notificação que fazia meu coração dar um pulinho, eu acordava já meio doido pra responder suas mensagens, com aquele sorrisinho bobo no rosto, sem eu nem perceber, até perceber que já fazia parte de mim.
+<p>
+Quando eu abria o wpp ou o insta e via mais de 100 mensagens suas meu coração simplesmente derretia, eu amava aquilo, amo né kakakaka, amo você, amo nossas conversas, amo cada detalhe desse nosso jeito de existir juntos, mesmo à distância ou pessoalmente, mesmo no simples ato de trocar palavras, é tudo tão natural, tão fluido, tão verdadeiro, nada forçado, nada planejado, não dava pra prever, simplesmente aconteceu.
+<p>
+Foi como se nossos sentimentos tivessem crescido sozinhos, no silêncio das entrelinhas, nas risadas compartilhadas, nas noites e dias conversando sem ver o tempo passar. Nossas almas não precisaram se conhecer elas se reconheceram, elas se encontraram. Luci luci me disse isso uma vez e desde que isso aconteceu essa frase mora em mim, porque é exatamente assim que eu sinto, eu acredito fielmente nisso, não foi coincidência, não foi acaso, foi encontro.
+<p>
+E então veio aquele dia, nosso rolê no shopping, uma coisa aparentemente simples mas que mudou tudo dentro de mim, sentado no seu lado no cinema, olhando para o seu rosto enquanto você estava distraída, concentrada no filme, foi ali que eu percebi, ali naquele momento silencioso, eu percebi que você não saía da minha cabeça, não saía antes, não saiu depois, e não sai até hoje, nunca teve um dia que percebi de fato que gostava de você, eu só comecei a te amar, foi tão natural e fluido que foi algo que nem eu mesmo sei explicar.
+<p>
+Desde então cada detalhe seu ficou guardado em mim., seu jeito, seu olhar, sua presença, até quando você nem percebe que está sendo observada, você virou pensamento constante, virou conforto, virou sorriso fácil, virou casa, e hoje olhando pra tudo isso eu só consigo sentir gratidão, uma gratidão imensa por ter te conhecido, por ter cruzado o seu caminho, por ter vivido algo tão bonito de forma tão espontânea.
+<p>
+Eu amo você, amo nossa história, amo como tudo começou sem promessas e se transformou em sentimento, a,o o jeito que você entrou na minha e ficou, e sou eternamente grato por cada conversa, cada mensagem, cada momento que nos trouxe até aqui.
+</p>
+</div>
+
+<button onclick="toggle('p3')">☆ quando me apaixonei por você °❀⋆.ೃ࿔*:･</button>
+<div class="popup" id="p3">
+<h2>✧ o processo ✧</h2>
+<p>
+Não existiu um começo definido, não teve um primeiro passo consciente, não houve um instante em que eu parei e pensei agora estou gostando dela, foi algo que simplesmente começou e percebi enquanto eu vivia, enquanto eu conversava com você, enquanto eu ria das coisas mais simples, enquanto eu aprendia seus jeitos sem perceber que estava guardando cada um deles dentro de mim, no início era leve, era tranquilo, era só aquela sensação boa de querer continuar ali, de não querer encerrar a conversa, de sentir que o tempo passava diferente quando eu falava com você.  
+<p>
+No começo eu não dei nome ao sentimento, não tentei entender, apenas deixei acontecer, deixei você entrar aos poucos na minha rotina, deixei suas mensagens virarem parte do meu dia, deixei seu jeito virar familiar, e quando eu vi, eu já estava esperando por você sem admitir isso nem para mim mesmo, já estava sorrindo antes mesmo de abrir a conversa, já estava sentindo algo que não era mais comum, mas que ainda parecia calmo demais para ser amor, ou pelo menos era o que eu dizia para mim.  
+<p>
+Com o tempo, você foi ficando, ficando de um jeito bonito, sem forçar espaço, sem exigir nada, apenas sendo você, e isso foi o suficiente para que meu coração começasse a se ajustar ao seu ritmo, eu comecei a perceber que meus dias tinham mais cor quando você fazia parte deles, que até as coisas cansativas ficavam mais leves quando eu tinha você para dividir, e mesmo assim eu continuei sem perceber exatamente quando tudo mudou, porque não houve mudança brusca, houve crescimento.  
+<p>
+Cada conversa nossa acrescentava algo em mim, cada detalhe seu era como uma pequena marca deixada no meu coração, seu jeito de falar, suas manias, suas reações inesperadas, sua forma única de existir, tudo isso foi criando um sentimento que não parava de crescer, mas crescia em silêncio, sem pressa, sem alarde, apenas ocupando espaço, até que esse espaço começou a ser grande demais para ser ignorado.  
+<p>
+Teve um momento em que eu percebi que você já estava nos meus pensamentos mais do que qualquer outra coisa, que eu pensava em você nos intervalos do dia, que eu imaginava você mesmo quando estava distraído, que eu queria te contar coisas pequenas só para ter um motivo de falar com você, e ainda assim eu não consegui apontar um início de quando comecei a te amar, porque quando tentei olhar para trás, você já estava lá há muito tempo.  
+<p>
+Eu percebi que você tinha virado minha parte favorita do dia, aquela presença que conforta, que acalma, que faz tudo parecer menos pesado, você virou meu sorriso fácil, meu pensamento constante, meu cuidado espontâneo, e eu comecei a entender que não era mais só carinho, não era mais só gostar, mas mesmo assim não houve um clique definitivo, porque eu já estava completamente envolvido antes mesmo de aceitar isso.  
+<p>
+Quando eu finalmente me dei conta do que sentia, foi como acordar e perceber que o sonho era real, você já era alguém que morava em mim, alguém que eu queria proteger, cuidar, amar com calma e intensidade ao mesmo tempo, alguém que fazia meu coração bater diferente sem esforço algum, você já era essencial, e eu não lembrava mais como era a vida antes de você ocupar esse espaço.  
+<p>
+Eu não lembro do dia em que me apaixonei, porque não foi um dia, foi um processo inteiro, feito de momentos pequenos, de conversas longas, de risadas bobas, de silêncios confortáveis, de conexões sinceras, foi um amor que não chegou gritando, mas ficou firme quando chegou, foi um amor que cresceu enquanto eu nem estava olhando.  
+<p>
+Com o passar do tempo, amar você se tornou algo natural, tão natural quanto respirar, tão simples quanto pensar em você sem perceber, eu comecei a incluir você nos meus planos, nos meus desejos, nos meus sonhos mais quietos, você virou futuro sem que eu precisasse decidir isso, virou escolha sem que eu precisasse escolher, apenas aconteceu.  
+<p>
+Hoje, quando olho para tudo isso, eu entendo que o que sinto por você é profundo justamente porque não nasceu de um impulso, nasceu da convivência, do cuidado, da admiração diária, nasceu de te conhecer de verdade e ainda assim querer ficar, querer mais, querer você, nasceu do jeito mais bonito possível, aos poucos, com verdade.  
+<p>
+Então quando você me pergunta quando eu comecei a gostar de você, eu não consigo te dar uma data, um horário ou um momento exato, porque a verdade é que eu comecei sem perceber, continuei sem notar, e quando finalmente entendi o que estava acontecendo, eu já estava completamente apaixonado, entregue, envolvido, feliz, e certo de que amar você é uma das coisas mais lindas que já aconteceram comigo.  
+<p>
+E se alguém me perguntasse se eu mudaria algo, eu diria que não, porque foi exatamente desse jeito lento, sincero e silencioso que você se tornou tudo, sem aviso, sem pressa, apenas ficando, ficando tanto, que virou amor.  
+</p>
+</div>
+
+<button onclick="toggle('p4')">⸜(｡˃ ᵕ ˂ )⸝♡ o futuro que imagino para nós dois juntos 𖹭</button>
+<div class="popup" id="p4">
+<h2>♡ futuro ♡</h2>
+<p>
+Acordar ao seu lado em uma casa pequena em BH virou a coisa mais natural do mundo, o quarto ainda meio escuro, a luz entrando devagar pela janela, você dormindo tranquila, o cabelo bagunçado, a respiração calma, e eu fico alguns segundos só observando, não por falta do que fazer, mas porque esse silêncio confortável virou meu lugar favorito, eu levanto com cuidado para não te acordar, atravesso a casa que é pequena mas cheia de nós, cheia de quadros, livros, desenhos, posters, cores, memórias espalhadas pelas paredes, tudo maximalista, tudo com significado, tudo com amor.  
+<p>
+A cozinha sempre tem alguma bagunça boa, canecas combinando, imãs na geladeira, bilhetes colados, desenhos infantis presos com fita, eu preparo o café enquanto penso no dia, no trabalho, nos estudos, na vida, e mesmo em meio a tudo isso minha cabeça volta para você, para o jeito como você acorda, para a voz ainda rouca de sono, para o abraço quente que você sempre dá quando chega na cozinha, como se aquilo fosse um ritual nosso, como se o dia só começasse de verdade depois disso.  
+<p>
+Você aparece com aquele sorriso tranquilo que sempre me desmonta, senta perto, encosta em mim, pergunta do dia, comenta alguma ideia nova de arte, algum projeto, algum sentimento, e eu te escuto com atenção real, porque te ouvir nunca foi esforço, sempre foi escolha, sempre foi prazer, a gente conversa sobre psicologia, sobre nós, sobre a vida, sobre como o mundo é confuso e bonito ao mesmo tempo, um pouco de tudo como sempre, e claro cheio de melosidade hihi, e eu penso em como é especial dividir isso com alguém que sente profundo e pensa com o coração aberto.  
+<p>
+Nossa filha acorda logo depois, pequena, sonolenta, andando devagar pela casa, e quando ela aparece tudo muda de ritmo, a casa enche de som, de riso, de movimento, você se abaixa para falar com ela, com paciência, com carinho, com aquele amor que ensina sem machucar, eu observo vocês duas e sinto aquele aperto bom no peito, a certeza silenciosa de que esse é exatamente o lugar onde eu deveria estar.  
+<p>
+A rotina segue simples e cheia, arrumar a casa juntos, mesmo que nunca fique perfeita, separar as coisas da escola/faculdade, organizar mochilas pequenas, responder mensagens, planejar o almoço, dividir tarefas sem peso, sem cobrança, com parceria, às vezes com risadas, às vezes com cansaço, mas sempre com respeito, sempre com aquele entendimento mudo de que estamos do mesmo lado.  
+<p>
+Quando cada um segue para seus compromissos, eu levo comigo a imagem de você ficando na casa, criando, estudando, sonhando, transformando sentimentos em arte, cuidando do mundo do seu jeito, e isso me dá força, porque saber que você existe do jeito que existe torna tudo mais possível, mais leve, mais suportável.  
+<p>
+No fim do dia, voltar para casa é sempre voltar para você, para o cheiro conhecido, para o toque que acalma, para as conversas longas na sala, sentados no chão ou no sofá, falando sobre o dia, sobre pessoas, sobre a nossa filha, sobre o futuro, sobre coisas bobas e profundas ao mesmo tempo, a casa pequena segura tudo isso sem reclamar, porque ela é feita de sentimento.  
+<p>
+A noite, depois que nossa filha dorme, a gente fica junto em silêncio ou em conversa baixa, você encostada em mim, eu com o braço ao seu redor, e as vezes eu penso em como tantas palavras que já te escrevi nasceram de sentimentos como esse, de momentos assim, de uma vontade constante de te dizer o que sinto, mesmo quando não sei como, e percebo que tudo aquilo que um dia eu precisei aprender a colocar em palavras virou vida real.  
+<p>
+O casamento não é um evento distante, é o que a gente vive todo dia, é dividir decisões, sonhos, responsabilidades, é escolher ficar mesmo quando o dia foi difícil, é olhar para você e reconhecer parceria, amor e casa no mesmo corpo, no mesmo abraço, na mesma pessoa.  
+<p>
+Deitar ao seu lado no fim do dia é sempre uma confirmação silenciosa de que o futuro não precisa ser grandioso para ser perfeito, ele só precisa ser nosso, com rotina, com carinho, com estabilidade, com calor humano, com amor constante, desses que não gritam, mas sustentam, e enquanto eu fecho os olhos eu penso que tudo o que sonhei um dia está aqui, respirando ao meu lado, existindo comigo, e eu durmo em paz sabendo que esse é o futuro que eu escolhi viver com você.  
+</p>
+</div>
+
+</div>
+</div>
+
+<footer>
+✿ feito com amor verdadeiro ✿ ♡ ★
+</footer>
+
+</body>
+</html>
+
